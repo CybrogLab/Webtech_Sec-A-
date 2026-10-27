@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(245, 247, 250);
+    text-align: center;
+}
+
+fieldset {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: rgb(225, 235, 247);
+    border: 2px solid rgb(25, 55, 95);
+    border-radius: 8px;
+}
+
+legend {
+    margin: 0 auto;
+    padding: 5px 15px;
+    color: rgb(25, 55, 95);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+table {
+    margin: 0 auto;
+    border-spacing: 10px;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid rgb(180, 185, 190);
+    border-radius: 4px;
+}
+
+button {
+    text-align: center;
+    display: block;
+    margin: 20px auto 0;
+    background-color: rgb(25, 55, 95);
+    color: rgb(255, 255, 255);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(35, 75, 125);
+}

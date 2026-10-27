@@ -1,0 +1,149 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", serif;
+    background-color: rgb(245, 247, 250);
+    color: rgb(40, 40, 40);
+}
+
+/* Header */
+header {
+    background-color: rgb(25, 55, 95);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Header Links */
+header a {
+    display: inline-block;
+    background-color: rgb(255, 255, 255);
+    color: rgb(25, 55, 95);
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border: 2px solid rgb(0, 21, 255);
+    border-radius: 5px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: rgb(35, 75, 125);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    padding: 15px;
+}
+
+nav ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: rgb(255, 200, 80);
+}
+
+/* Main Section */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Fieldset */
+fieldset {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(158, 158, 158);
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgb(200, 205, 210);
+}
+
+fieldset h1 {
+    color: rgb(25, 55, 95);
+    font-size: 32px;
+}
+
+fieldset p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Search Input */
+input[type="search"] {
+    width: 300px;
+    padding: 12px;
+    border: 1px solid rgb(180, 185, 190);
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Search Button */
+button {
+    background-color: rgb(25, 110, 85);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+    padding: 12px 22px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: rgb(15, 85, 65);
+}
+
+/* Footer */
+footer {
+    background-color: rgb(25, 55, 95);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        padding: 10px;
+    }
+
+    input[type="search"] {
+        width: 80%;
+    }
+
+    button {
+        margin-top: 10px;
+    }
+
+    fieldset {
+        padding: 15px;
+    }
+}

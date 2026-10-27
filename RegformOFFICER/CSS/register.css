@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(252, 252, 254);
+}
+h1{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+header {
+    background-color: rgb(25, 55, 95);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+}
+header a{
+   
+    display: inline-block;
+    background-color: rgb(255, 255, 255);
+    color: rgb(25, 55, 95);
+    padding: 10px 20px;
+    margin: 5px;
+    border: 2px solid rgb(0, 21, 255);
+    border-radius: 5px;
+
+}

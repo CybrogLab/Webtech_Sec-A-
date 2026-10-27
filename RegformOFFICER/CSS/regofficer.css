@@ -1,0 +1,100 @@
+
+body {
+    background-color: rgb(252, 252, 252);
+    font-family: Arial, sans-serif;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 32px;
+}
+
+/* Subtitle */
+p {
+    color: rgbrgb(0, 0, 0);
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Form Position and Size */
+form {
+    max-width: 750px;
+    margin: 0 auto;   
+
+}
+
+/* Form Sections */
+fieldset {
+    background-color: white;
+    border: 2px solid rgb(39, 2, 250);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Titles */
+legend {
+    color: rgb(39, 2, 250);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Table */
+table {
+    width: 100%;
+}
+
+/* Labels */
+label {
+    color: #333;
+    font-size: 15px;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select,
+textarea {
+    padding: 8px;
+    border: 1px solid rgb(153, 153, 153);
+    border-radius: 6px;
+    background-color: rgb(245, 245, 255);
+}
+
+/* Input Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid rgb(102, 51, 153);
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background-color: rgb(102, 51, 153);
+    color: rgb(252, 252, 252);
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Button Hover */
+input[type="submit"]:hover {
+    background-color: rgb(142, 108, 200);
+}
+
+/* Application Notice */
+form > label {
+    color: rgb(178, 34, 34);
+    text-align: center;
+    font-weight: bold;
+}
