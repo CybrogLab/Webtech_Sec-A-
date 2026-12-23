@@ -1,0 +1,1 @@
+<?php define('FINDORA_VIEW',true);require __DIR__.'/common/control/dashboard.php';

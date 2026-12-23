@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>FindoraMVC</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  body{margin:30px auto;padding:0 5%;max-width:1100px;font:16px/1.6 system-ui;color:#173141}h1,h2{color:#086656}h2{border-top:2px solid #aaccc7;padding-top:18px;margin-top:42px}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:9px;border-bottom:1px solid #ccd9df;overflow-wrap:anywhere}th{background:#153948;color:white}tr:nth-child(even){background:#f1f6f7}a{color:#07675c}nav{padding:12px;background:#f1f6f7}tr{break-inside:avoid}h2,h3{break-after:avoid}@media(max-width:680px){table{display:block;overflow:auto}td{min-width:118px}}
+  </style>
+</head>
+<body>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#findora-mvc--faculty-demonstration-guide"
+id="toc-findora-mvc--faculty-demonstration-guide">Findora MVC | Faculty
+demonstration guide</a>
+<ul>
+<li><a href="#how-to-navigate" id="toc-how-to-navigate">How to
+navigate</a></li>
+<li><a href="#owner" id="toc-owner">Owner</a></li>
+<li><a href="#finder" id="toc-finder">Finder</a></li>
+<li><a href="#officer" id="toc-officer">Officer</a></li>
+<li><a href="#your-module--platform-moderator"
+id="toc-your-module--platform-moderator">Your module — Platform
+Moderator</a>
+<ul>
+<li><a href="#explain-one-action-aloud"
+id="toc-explain-one-action-aloud">Explain one action aloud</a></li>
+</ul></li>
+<li><a href="#ajax-and-json" id="toc-ajax-and-json">AJAX and
+JSON</a></li>
+<li><a href="#sessions-and-cookies"
+id="toc-sessions-and-cookies">Sessions and cookies</a></li>
+<li><a href="#php-and-javascript-validation"
+id="toc-php-and-javascript-validation">PHP and JavaScript
+validation</a></li>
+<li><a href="#common-model-reference"
+id="toc-common-model-reference">Common model reference</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="findora-mvc--faculty-demonstration-guide">Findora MVC | Faculty
+demonstration guide</h1>
+<h2 id="how-to-navigate">How to navigate</h2>
+<p>Start at index.php. The root PHP files forward to common/control.
+Each folder named owner, finder, officer, admin or common has model
+(database work), control (request handling and PHP checks) and view
+(display). Templates use PHP to print values safely. Open the controller
+URL, never the view directly. Use the exact spelling and spaces shown
+here. In the tables below, omit the .php extension when searching by
+base name.</p>
+<p>Example: the URL admin/control/database.php checks the moderator
+account, calls admin/model/AdminModel.php, then includes
+admin/view/database.php. A form in that view posts back to the
+controller. HTML and CSS are presentation. PHP can appear in all three
+layers.</p>
+<p>The lists below count user tasks. Each includes at least eight and
+all four CRUD letters. A shared model handles transactions that affect
+multiple roles. The lists do not claim that shared code was
+independently written four times. C means create, R read, U update and D
+delete.</p>
+<h2 id="owner">Owner</h2>
+<p>Open owner/control and owner/view. Matching filenames contain the
+controller and template. OwnerModel means owner/model/OwnerModel.php.
+Workflow means common/model/WorkflowModel.php.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>CRUD</th>
+<th>Controller</th>
+<th>Model function and table</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Report a loss</td>
+<td>C</td>
+<td>report lost</td>
+<td>Workflow.createLostItem → lost_items</td>
+</tr>
+<tr class="even">
+<td>List or search own losses</td>
+<td>R</td>
+<td>lost item</td>
+<td>OwnerModel.listLost → lost_items</td>
+</tr>
+<tr class="odd">
+<td>Remove an unclaimed loss</td>
+<td>D</td>
+<td>lost item</td>
+<td>OwnerModel.deleteLost → lost_items</td>
+</tr>
+<tr class="even">
+<td>Find potential matches</td>
+<td>R</td>
+<td>matches</td>
+<td>Workflow.getOwnerLostItems and getActiveFoundItems, then
+OwnerModel.matchingItems</td>
+</tr>
+<tr class="odd">
+<td>Submit ownership evidence</td>
+<td>C</td>
+<td>submit claim</td>
+<td>Workflow.createClaim → claims, updates both item statuses</td>
+</tr>
+<tr class="even">
+<td>Read recent claims</td>
+<td>R</td>
+<td>owner dashboard</td>
+<td>OwnerModel.recentClaims → claims, found_items and item_history</td>
+</tr>
+<tr class="odd">
+<td>Read latest lost reports</td>
+<td>R</td>
+<td>owner dashboard</td>
+<td>OwnerModel.recentLost → lost_items</td>
+</tr>
+<tr class="even">
+<td>Load profile</td>
+<td>R</td>
+<td>update profile</td>
+<td>OwnerModel.ownerProfile → owners</td>
+</tr>
+<tr class="odd">
+<td>Edit profile</td>
+<td>U</td>
+<td>update profile</td>
+<td>OwnerModel.saveOwner → owners and users</td>
+</tr>
+<tr class="even">
+<td>Search available finds</td>
+<td>R</td>
+<td>ajax</td>
+<td>Dashboard.dashboardSearch → found_items</td>
+</tr>
+</tbody>
+</table>
+<h2 id="finder">Finder</h2>
+<p>Start with finder/view/report-found.php. The hyphenated
+control/report-found.php loads categories. The form submits to
+control/report_found.php with an underscore. FinderModel means
+finder/model/FinderModel.php.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>CRUD</th>
+<th>Controller</th>
+<th>Model function and table</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Report a find</td>
+<td>C</td>
+<td>report_found</td>
+<td>Workflow.createFoundItem → found_items</td>
+</tr>
+<tr class="even">
+<td>Read personal items</td>
+<td>R</td>
+<td>my-found-items</td>
+<td>Workflow.getFinderItems → found_items</td>
+</tr>
+<tr class="odd">
+<td>Change eligible status</td>
+<td>U</td>
+<td>finder_actions</td>
+<td>FinderModel.updateFoundItem → found_items</td>
+</tr>
+<tr class="even">
+<td>Delete own eligible item</td>
+<td>D</td>
+<td>finder_actions</td>
+<td>FinderModel.deleteFoundItem → found_items</td>
+</tr>
+<tr class="odd">
+<td>Look up lost reports</td>
+<td>R</td>
+<td>lost-reports</td>
+<td>FinderModel.getLostReports → lost_items</td>
+</tr>
+<tr class="even">
+<td>Inspect claims</td>
+<td>R</td>
+<td>claim-requests</td>
+<td>Workflow.getClaimsForReviewer → claims for this finder</td>
+</tr>
+<tr class="odd">
+<td>Decide claim</td>
+<td>U</td>
+<td>review_claim</td>
+<td>Workflow.reviewClaim → claims and item states</td>
+</tr>
+<tr class="even">
+<td>Return a bag still with finder</td>
+<td>C</td>
+<td>handover</td>
+<td>Workflow.completeHandover → handovers and item_history</td>
+</tr>
+<tr class="odd">
+<td>Read profile</td>
+<td>R</td>
+<td>profile-page</td>
+<td>FinderModel.getProfile → finders</td>
+</tr>
+<tr class="even">
+<td>Edit profile</td>
+<td>U</td>
+<td>profile</td>
+<td>FinderModel.updateProfile → finders and users</td>
+</tr>
+</tbody>
+</table>
+<p>For update and delete use view/my-found-items.php. Review and return
+forms are in view/claim-requests.php. Profile edits use
+view/profile-page.php.</p>
+<h2 id="officer">Officer</h2>
+<p>OfficerModel means officer/model/OfficerModel.php. Start at
+officer/control/regOfficer.php. It loads regOff.php for application
+validation. The main templates are officer/view/regOfficer.php,
+items.php and claims.php.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>CRUD</th>
+<th>Controller</th>
+<th>Model function and table</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apply for office access</td>
+<td>C</td>
+<td>regOff</td>
+<td>OfficerModel.submitApplication → officer_applications</td>
+</tr>
+<tr class="even">
+<td>Search lost and found records</td>
+<td>R</td>
+<td>items</td>
+<td>OfficerModel.getItems → both item tables using UNION ALL</td>
+</tr>
+<tr class="odd">
+<td>Receive a physical item</td>
+<td>U</td>
+<td>items</td>
+<td>Workflow.receiveItem → found_items custody and storage</td>
+</tr>
+<tr class="even">
+<td>Moderate an eligible listing</td>
+<td>U</td>
+<td>items</td>
+<td>OfficerModel.updateItem → lost_items or found_items</td>
+</tr>
+<tr class="odd">
+<td>Delete an unlinked listing</td>
+<td>D</td>
+<td>items</td>
+<td>OfficerModel.deleteItem → lost_items or found_items</td>
+</tr>
+<tr class="even">
+<td>Inspect evidence and claims</td>
+<td>R</td>
+<td>claims</td>
+<td>Workflow.getClaimsForReviewer → claims joined with reports</td>
+</tr>
+<tr class="odd">
+<td>Record a decision</td>
+<td>U</td>
+<td>claims</td>
+<td>Workflow.reviewClaim → claims</td>
+</tr>
+<tr class="even">
+<td>Complete office handover</td>
+<td>C</td>
+<td>claims</td>
+<td>Workflow.completeHandover → handovers and item_history</td>
+</tr>
+<tr class="odd">
+<td>Check office workload</td>
+<td>R</td>
+<td>ajax</td>
+<td>Dashboard.dashboardCounts → found_items and claims</td>
+</tr>
+<tr class="even">
+<td>Find custody by code</td>
+<td>R</td>
+<td>ajax</td>
+<td>Dashboard.dashboardSearch → found_items</td>
+</tr>
+</tbody>
+</table>
+<p>Approval confirms ownership. Custody determines who can return the
+item. Before intake only the reporting finder can complete the return.
+After intake an authorized officer completes it. The archive preserves
+both receiving and completing accounts.</p>
+<h2 id="your-module--platform-moderator">Your module — Platform
+Moderator</h2>
+<p>The folder name is admin. The database role is moderator. A
+controller named database.php is the workbench request handler. The
+connection is in config/db.php. All workbench forms are in
+admin/view/database.php. Open admin/control/database.php and find the
+action from the middle column. Then open admin/model/AdminModel.php and
+find the method in the last column.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Action or control</th>
+<th>Model method and table</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>C Add category</td>
+<td>add_category, line 19</td>
+<td>addCategory, line 206 → categories</td>
+</tr>
+<tr class="even">
+<td>R Display categories</td>
+<td>database</td>
+<td>getCategories → categories</td>
+</tr>
+<tr class="odd">
+<td>U Edit or deactivate</td>
+<td>update_category, line 27</td>
+<td>updateCategory, line 213 → categories</td>
+</tr>
+<tr class="even">
+<td>D Delete unused test category</td>
+<td>delete_category, line 37</td>
+<td>deleteCategory, line 222 → categories</td>
+</tr>
+<tr class="odd">
+<td>R List accounts</td>
+<td>database</td>
+<td>getUsers → users</td>
+</tr>
+<tr class="even">
+<td>U Suspend or restore</td>
+<td>update_user, line 44</td>
+<td>updateUser, line 229 → users</td>
+</tr>
+<tr class="odd">
+<td>D Remove eligible account</td>
+<td>delete_user, line 52</td>
+<td>deleteUser, line 239 → users and profile</td>
+</tr>
+<tr class="even">
+<td>R Inspect listings</td>
+<td>database</td>
+<td>getItems → lost_items and found_items</td>
+</tr>
+<tr class="odd">
+<td>U Moderate listing</td>
+<td>update_item, line 59</td>
+<td>updateItem, line 312 → item table</td>
+</tr>
+<tr class="even">
+<td>D Remove eligible listing</td>
+<td>delete_item, line 73</td>
+<td>deleteItem, line 352 → item table</td>
+</tr>
+<tr class="odd">
+<td>R Monitor claims</td>
+<td>database</td>
+<td>getClaims → claims</td>
+</tr>
+<tr class="even">
+<td>U Resolve complaint</td>
+<td>update_report, line 84</td>
+<td>updateReport → reports</td>
+</tr>
+<tr class="odd">
+<td>U Review application, C account on approval</td>
+<td>update_application, line 92</td>
+<td>updateApplication → reviewOfficerApplication, line 104 →
+officer_applications and users</td>
+</tr>
+<tr class="even">
+<td>R Inspect completed returns</td>
+<td>database</td>
+<td>getHistory → item_history</td>
+</tr>
+<tr class="odd">
+<td>R Inspect recent actions</td>
+<td>database</td>
+<td>getRecentLogs → activity_logs</td>
+</tr>
+<tr class="even">
+<td>U Save appearance</td>
+<td>settings</td>
+<td>admin/model/Settings.php → savePreference → settings</td>
+</tr>
+</tbody>
+</table>
+<p>The dashboard controller uses Workflow.getAdminStats. User report
+means a complaint. Ownership claim means a request to recover a
+belonging. The moderator monitors claims and handles complaints. The
+finder or officer decides ownership.</p>
+<h3 id="explain-one-action-aloud">Explain one action aloud</h3>
+<ol type="1">
+<li>In the Users section I choose suspended and press Update. The form
+sends action, id, status and token.</li>
+<li>common/control/auth.php verifies the token and checks my current
+account. admin/control/database.php requires moderator and checks the
+allowed status.</li>
+<li>AdminModel.updateUser prepares SQL. The two question marks take
+status and account ID. bind_param uses s for string and i for integer.
+The WHERE clause excludes moderators.</li>
+<li>execute runs the update. affected_rows must equal one. An unchanged
+value can also produce zero. A successful update is logged.</li>
+<li>The next protected request from the suspended account clears its
+session. I can restore access with active. This preserves history.</li>
+</ol>
+<h2 id="ajax-and-json">AJAX and JSON</h2>
+<p>Each role has two GET actions on the common overview. Open the role's
+control/ajax.php and model/Dashboard.php. The browser script is
+common/view/assets/dashboard.js. The view common/view/dashboard.php sets
+data-endpoint according to the checked role. Only the server session
+grants access. Each endpoint requires its own role and calls its own
+dashboardCounts or dashboardSearch.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Endpoint</th>
+<th>action=counts</th>
+<th>action=search&amp;q=</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>owner/control/ajax.php</td>
+<td>My losses, claims, pending claims</td>
+<td>Available found items</td>
+</tr>
+<tr class="even">
+<td>finder/control/ajax.php</td>
+<td>My total, active, pending and returned</td>
+<td>Searching lost items</td>
+</tr>
+<tr class="odd">
+<td>officer/control/ajax.php</td>
+<td>In office, to review, ready at office</td>
+<td>Found items with custody</td>
+</tr>
+<tr class="even">
+<td>admin/control/ajax.php</td>
+<td>Users, open applications, open reports, handovers</td>
+<td>Registered users and status</td>
+</tr>
+</tbody>
+</table>
+<p>Press F12 → Network → Fetch/XHR. Click Refresh counts, then Search
+with the field blank. Inspect Response. Counts are a JSON object such as
+{"Users":4,"Applications":0,"Open reports":1,"Handovers":2}. Search
+gives an array of up to ten objects with code, title and detail. PHP
+json_encode creates the response. fetch sends the request. response.json
+reads the response. textContent updates only the relevant elements. The
+workbench filter is a regular GET form. The AJAX search is on the common
+overview.</p>
+<h2 id="sessions-and-cookies">Sessions and cookies</h2>
+<p>All four roles share one login system. Each signed-in browser session
+has three uses. Show common/control/auth.php and
+common/control/login.php.</p>
+<ul>
+<li>findora_user holds identity and role, with owner_id or finder_id
+where relevant. Login regenerates the session ID. findora_require_role
+rechecks users.status and role.</li>
+<li>token is a random value compared with the hidden field on POST using
+hash_equals. This helps prevent cross-site request forgery.</li>
+<li>findora_flash stores a one-time message across a redirect.
+findora_take_flash reads and clears it. Registration and login flows are
+shared. Owners, finders and officers can also demonstrate sending a
+listing concern. Moderators can demonstrate the setup message on a fresh
+installation.</li>
+</ul>
+<p>Use F12 → Application → Cookies. After login switch Compact or Normal
+view. Each role uses three cookies including PHP's session ID, or two
+explicit preference cookies if your examiner excludes PHP's automatic
+cookie.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Cookie</th>
+<th>Purpose</th>
+<th>Code</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>findora_session</td>
+<td>Browser-session ID only</td>
+<td>common/control/auth.php session_name and session_start</td>
+</tr>
+<tr class="even">
+<td>findora_role</td>
+<td>Last successful role for 30 days</td>
+<td>common/control/login.php calls preference</td>
+</tr>
+<tr class="odd">
+<td>findora_layout_owner, findora_layout_finder, findora_layout_officer
+or findora_layout_moderator</td>
+<td>One layout preference per role for 30 days</td>
+<td>common/control/dashboard.php calls preference</td>
+</tr>
+</tbody>
+</table>
+<p>Switching roles in the same browser can leave other layout cookies
+present. The two shared cookie names are reused. The admin theme is a
+separate database preference. Logout clears the session. The preference
+cookies remain.</p>
+<h2 id="php-and-javascript-validation">PHP and JavaScript
+validation</h2>
+<p>Browser checks give feedback. PHP checks submissions again. Models
+enforce data relationships and allowed state changes. Prepared
+statements separate data from SQL. HTML output uses findora_h to escape
+text.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Form</th>
+<th>PHP location and examples</th>
+<th>Browser side</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Login and signup</td>
+<td>common/control/login.php and signup.php check email, password,
+selected role and fields. Signup allows owner or finder, 2–100 character
+names and matching passwords of 8 or more bytes with letters and
+digits.</td>
+<td>common/view/assets/signup.js changes required owner fields.
+form-validation.js checks required, lengths, phone, passwords and file
+limits. HTML type=email checks email format.</td>
+</tr>
+<tr class="even">
+<td>Lost and found</td>
+<td>owner/control/report lost.php and finder/control/report_found.php
+check active category, 2–150 character name, 10–2000 description, valid
+nonfuture date and location.</td>
+<td>The matching template sets required, maxlength, date max and file
+accept. Finder photo limit is 2 MB.</td>
+</tr>
+<tr class="odd">
+<td>Owner claim</td>
+<td>owner/control/submit claim.php checks FND code, report ID, proof and
+10–2000 identifying characters. Workflow.createClaim checks ownership
+and duplicates.</td>
+<td>Shared JS and HTML file, length and required checks.</td>
+</tr>
+<tr class="even">
+<td>Officer registration</td>
+<td>officer/control/regOff.php checks 11 digits, employee ID,
+organization, agreement, matching password with a digit and document
+type and size.</td>
+<td>officer/view/regOfficer.js checks fields and writes messages by
+field.</td>
+</tr>
+<tr class="odd">
+<td>Review and handover</td>
+<td>finder/control/review_claim.php, handover.php and
+officer/control/claims.php call Workflow.reviewClaim and
+completeHandover. The model checks custody, status, date, location and
+notes of at least five characters.</td>
+<td>Required fields and date limits in the review views plus shared
+JavaScript.</td>
+</tr>
+<tr class="even">
+<td>Moderator</td>
+<td>admin/control/database.php checks category lengths, IDs, status and
+decisions. settings.php checks allowed themes, density and accent.</td>
+<td>admin/view/database.php uses required, maxlength, selects and
+confirmation prompts plus the common script. There is no separate admin
+validation library.</td>
+</tr>
+</tbody>
+</table>
+<p>CSS lives in common/view/assets/findora.css and admin/view/style.css.
+Show .grid, .card, the mobile media rule and the moderator theme
+selectors. A hidden button provides no authorization. The server checks
+the role.</p>
+<h2 id="common-model-reference">Common model reference</h2>
+<ul>
+<li>common/model/Account.php handles shared signup, login queries,
+profile IDs, active categories, account checks, document lookup and
+logging.</li>
+<li>common/model/WorkflowModel.php contains createLostItem,
+createFoundItem, createClaim, reviewClaim, receiveItem and
+completeHandover. A transaction keeps the handover, archive, active
+record removal and status changes together. A failed database operation
+rolls back the transaction.</li>
+<li>common/model/Reports.php inserts complaints.
+common/control/document.php checks who can access the documents.</li>
+<li>database/findora_db.sql defines 13 tables. users, owners and finders
+identify accounts and profiles. categories, lost_items and found_items
+describe listings. officer_applications, claims, handovers and
+item_history support the workflow. reports, settings and activity_logs
+support moderation. Relationships use joins and PHP checks. The schema
+does not declare foreign keys.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,81 @@
+/* Moderator pages share the main stylesheet. Settings change these colors. */
+.admin-wrap,
+.db-wrap {
+    width: 95%;
+    max-width: 1300px;
+    margin: 30px auto;
+}
+.admin-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+.admin-links a {
+    background: var(--red);
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+.db-wrap section {
+    margin: 22px 0;
+    padding: 18px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: auto;
+}
+.db-wrap form {
+    min-width: 165px;
+}
+.db-wrap input,
+.db-wrap select,
+.db-wrap button {
+    padding: 7px;
+    margin: 3px 0;
+}
+.db-msg {
+    color: #eb5656;
+}
+.db-ok {
+    color: #259b68;
+}
+.mini {
+    font-size: 13px;
+    color: var(--muted);
+}
+[data-theme='light'] {
+    --panel: white;
+    --panel2: #f4f6fa;
+    --text: #202330;
+    --border: #cdd2dd;
+    --muted: #545d70;
+}
+[data-theme='light'] body {
+    background: #edf1f5;
+}
+[data-theme='light'] input,
+[data-theme='light'] select,
+[data-theme='light'] textarea {
+    color: var(--text);
+    background: white;
+}
+[data-theme='light'] label {
+    color: var(--text);
+}
+[data-theme='light'] main a:not(.btn):not(.admin-links a),
+[data-theme='light'] h2,
+[data-theme='light'] .stat strong {
+    color: var(--red);
+}
+[data-accent='orange'] {
+    --red: #af4909;
+}
+[data-accent='teal'] {
+    --red: #00756c;
+}
+[data-density='compact'] td,
+[data-density='compact'] .stat,
+[data-density='compact'] .card {
+    padding: 6px;
+}
