@@ -1,0 +1,25 @@
+
+h1 
+{
+    color:dodgerblue;
+    font-size: 30px;
+    text-align: center;
+}
+h2
+{
+    color:dodgerblue;
+    font-size: 15px;
+    text-align: center;
+}
+legend
+{
+    color:dodgerblue ;
+}
+#b1
+{
+    background-color:dodgerblue ;
+}
+#b2
+{
+    background-color:lightsalmon;
+}

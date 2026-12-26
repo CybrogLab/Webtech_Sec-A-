@@ -1,0 +1,59 @@
+
+body {
+    font-family: Arial;
+    background-color: #f1f5fb;
+}
+
+h1 {
+    color: white;
+    font-size: 22px;
+}
+
+h2 {
+    color: #244675;
+    font-size: 20px;
+}
+
+.header {
+    background-color: #244675;
+    padding: 5px 20px;
+}
+
+.menu {
+    background-color: white;
+    width: 180px;
+    height: 500px;
+    float: left;
+    padding: 15px;
+}
+
+.menu a {
+    display: block;
+    padding: 12px;
+    color: #244675;
+    text-decoration: none;
+}
+
+.content {
+    margin-left: 225px;
+    padding: 15px;
+}
+
+fieldset {
+    background-color: white;
+    border: 1px solid lightgray;
+    margin-bottom: 15px;
+}
+
+legend {
+    color: dodgerblue;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+}
